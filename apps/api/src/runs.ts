@@ -1,7 +1,7 @@
 import {
   buildCamt054, buildPain001, buildPain002, shortRef,
   type CreditTransfer, type Party, type SettlementInfo, type TxStatus,
-} from '@micopay-cafe/iso20022';
+} from '@stellar-setts-micopay-cafe/iso20022';
 import Big from 'big.js';
 import { createHash, randomUUID } from 'node:crypto';
 import type { Asset, Transaction } from '@stellar/stellar-sdk';

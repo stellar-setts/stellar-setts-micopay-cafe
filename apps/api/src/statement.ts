@@ -1,4 +1,4 @@
-import { buildCamt053, shortRef, type Entry, type Party, type SettlementInfo } from '@micopay-cafe/iso20022';
+import { buildCamt053, shortRef, type Entry, type Party, type SettlementInfo } from '@stellar-setts-micopay-cafe/iso20022';
 import Big from 'big.js';
 import type { Asset } from '@stellar/stellar-sdk';
 import type { Db } from './db.js';

@@ -1,5 +1,5 @@
 {
-  "name": "micopay-cafe",
+  "name": "stellar-setts-micopay-cafe",
   "private": true,
   "type": "module",
   "workspaces": ["packages/*", "apps/*"],

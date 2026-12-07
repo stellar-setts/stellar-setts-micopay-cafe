@@ -1,5 +1,5 @@
 {
-  "name": "@micopay-cafe/iso20022",
+  "name": "@stellar-setts-micopay-cafe/iso20022",
   "version": "0.1.0",
   "private": true,
   "type": "module",
